@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Survival App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>STUDENT SURVIVAL</h1>
+
+    <div class="grid">
+
+       <div class="card" onclick="openNotes()">
+    📚 Notes Sharing
+</div>
+
+       <div class="attendance-container">
+
+    <h2>📊 Attendance Tracker</h2>
+
+    <input type="number" id="present" placeholder="Classes Attended">
+
+    <input type="number" id="total" placeholder="Total Classes">
+
+    <button onclick="calculateAttendance()">
+        Calculate Attendance
+    </button>
+
+    <h3 id="result"></h3>
+
+</div>
+
+        <div class="card">
+            ⏰ Exam Reminder
+        </div>
+
+        <div class="card">
+            💼 Placements
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+<div class="company">
+   Amazon Hiring
+</div>
+
+<div class="company">
+   TCS NQT Open
+</div>
+
+<div class="company">
+   Infosys Recruitment
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
